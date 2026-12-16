@@ -19,7 +19,7 @@
 ### 📥 Unduhan (tab Releases)
 | File | Fungsi |
 |---|---|
-| `OrangeFox-R12.0-Unofficial-X669C.img` | Image recovery untuk fastboot flash / fastboot boot |
+| `OrangeFox-R12.0-X669C.img` | Image recovery untuk fastboot flash / fastboot boot |
 | `OrangeFox-R12.0-X669C-Flash.zip` | ZIP installer untuk flash dari recovery lain (ada banner + cek device) |
 
 ### ✨ Fitur
@@ -36,9 +36,9 @@
 ### 🔧 Cara flash
 ```bash
 # via fastboot (dari bootloader)
-fastboot flash recovery OrangeFox-R12.0-Unofficial-X669C.img
+fastboot flash recovery OrangeFox-R12.0-X669C.img
 # atau boot sekali tanpa flash:
-fastboot boot OrangeFox-R12.0-Unofficial-X669C.img
+fastboot boot OrangeFox-R12.0-X669C.img
 ```
 Atau flash file ZIP-nya dari recovery yang sudah ada (OrangeFox/TWRP).
 
@@ -65,7 +65,7 @@ Buka **Issues** di repo ini. Sertakan: varian firmware (`ro.build.fingerprint`),
 ### 📥 Downloads (Releases tab)
 | File | Purpose |
 |---|---|
-| `OrangeFox-R12.0-Unofficial-X669C.img` | Recovery image for fastboot flash / fastboot boot |
+| `OrangeFox-R12.0-X669C.img` | Recovery image for fastboot flash / fastboot boot |
 | `OrangeFox-R12.0-X669C-Flash.zip` | Installer ZIP to flash from another recovery (with banner + device checks) |
 
 ### ✨ Features
@@ -82,9 +82,9 @@ Buka **Issues** di repo ini. Sertakan: varian firmware (`ro.build.fingerprint`),
 ### 🔧 Flashing
 ```bash
 # via fastboot (from bootloader)
-fastboot flash recovery OrangeFox-R12.0-Unofficial-X669C.img
+fastboot flash recovery OrangeFox-R12.0-X669C.img
 # or boot once without flashing:
-fastboot boot OrangeFox-R12.0-Unofficial-X669C.img
+fastboot boot OrangeFox-R12.0-X669C.img
 ```
 Or flash the ZIP file from an existing recovery (OrangeFox/TWRP).
 
@@ -95,6 +95,9 @@ Open an **Issue** in this repo. Include: firmware variant (`ro.build.fingerprint
 - Device tree: this folder (generated with `twrpdtgen` + InnovaTexProject fixes for X669C)
 - Build system: OrangeFox R12.0 (`fox_12.1`), original project in repo `InnovaTexProject/orangefox-infinix-x669c`
 - Kernel & DTB: stock from X669C Android 12 firmware
+
+### 📝 Changelog
+- **ofrp-x669c-16**: build stabil terverifikasi (boot, sentuh, dekripsi PIN, MTP/ADB); fix dekripsi FBE (Trustonic TA terbaru) + fix Magisk terdeteksi (init tanpa UPX) + tema/resolusi benar.
 
 ---
 
