@@ -20,7 +20,6 @@
 | File | Fungsi |
 |---|---|
 | `OrangeFox-R12.0-X669C.img` | Image recovery untuk fastboot flash / fastboot boot |
-| `OrangeFox-R12.0-X669C-Flash.zip` | ZIP installer untuk flash dari recovery lain (ada banner + cek device) |
 
 ### ✨ Fitur
 - Dekripsi `/data` (FBE) dengan PIN/pola perangkat stok
@@ -40,7 +39,7 @@ fastboot flash recovery OrangeFox-R12.0-X669C.img
 # atau boot sekali tanpa flash:
 fastboot boot OrangeFox-R12.0-X669C.img
 ```
-Atau flash file ZIP-nya dari recovery yang sudah ada (OrangeFox/TWRP).
+ZIP installer recovery ditunda sampai metode flash satu slot terbukti aman — untuk sekarang gunakan file `.img` via fastboot.
 
 ### 🐞 Lapor bug
 Buka **Issues** di repo ini. Sertakan: varian firmware (`ro.build.fingerprint`), langkah reproduksi, dan bila bisa screenshot/log (`dmesg` dari recovery).
@@ -66,7 +65,6 @@ Buka **Issues** di repo ini. Sertakan: varian firmware (`ro.build.fingerprint`),
 | File | Purpose |
 |---|---|
 | `OrangeFox-R12.0-X669C.img` | Recovery image for fastboot flash / fastboot boot |
-| `OrangeFox-R12.0-X669C-Flash.zip` | Installer ZIP to flash from another recovery (with banner + device checks) |
 
 ### ✨ Features
 - Stock `/data` (FBE) decryption with device PIN/pattern
@@ -86,7 +84,7 @@ fastboot flash recovery OrangeFox-R12.0-X669C.img
 # or boot once without flashing:
 fastboot boot OrangeFox-R12.0-X669C.img
 ```
-Or flash the ZIP file from an existing recovery (OrangeFox/TWRP).
+The recovery installer ZIP is postponed until single-slot flashing is proven safe — use the `.img` via fastboot for now.
 
 ### 🐞 Bug reports
 Open an **Issue** in this repo. Include: firmware variant (`ro.build.fingerprint`), reproduction steps, and screenshots/logs (`dmesg` from recovery) if possible.
